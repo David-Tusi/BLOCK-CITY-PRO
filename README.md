@@ -9,8 +9,8 @@ Este repositorio contiene una aplicación Android en modo horizontal que carga e
 
 ## Contenido
 - Proyecto Android con WebView y configuración de pantalla horizontal.
-- Juego HTML de ciudad con HUD, movimiento, salto y modo coche.
-- Pantalla de carga animada en español.
+- Ciudad explorable con HUD, joystick, salto, turbo, coches conducibles, paquetes, misiones, dinero/niveles y minimapa.
+- Pantalla de carga animada en español y guardado local automático/manual en el teléfono.
 - Logo SVG propio integrado en la pantalla de inicio.
 - Workflow de GitHub Actions para generar una APK debug automáticamente.
 
