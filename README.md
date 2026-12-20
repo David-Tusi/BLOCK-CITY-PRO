@@ -1,28 +1,26 @@
 <div align="center">
-<img src="app/src/main/assets/logo.svg" width="220" alt="BLOCK CITY PRO logo">
 
 # BLOCK CITY PRO 🚗🌆
-**Demo jugable para Android • Proyecto compilable desde GitHub Actions**
+### 3D Android city-exploration prototype
+
 </div>
 
-Este repositorio contiene una aplicación Android en modo horizontal que carga el juego HTML desde sus recursos locales (funciona sin depender de una web externa).
+This repository now includes a separate Godot 4.3 3D project and a GitHub Actions workflow to export an Android APK. The older HTML/WebView build is not the new Godot 3D APK.
 
-## Contenido
-- Proyecto Android con WebView y configuración de pantalla horizontal.
-- Ciudad explorable con HUD, joystick, salto, turbo, coches conducibles, paquetes, misiones, dinero/niveles y minimapa.
-- Pantalla de carga animada en español y guardado local automático/manual en el teléfono.
-- Logo SVG propio integrado en la pantalla de inicio.
-- Workflow de GitHub Actions para generar una APK debug automáticamente.
+## Build APK from Android (no PC)
+1. Open [GitHub Actions](https://github.com/David-Tusi/BLOCK-CITY-PRO/actions).
+2. Choose **Build BLOCK CITY PRO 3D Android APK**.
+3. Tap **Run workflow** if available, or wait for the push-triggered build.
+4. When the run finishes with a green check, open it and scroll to **Artifacts**.
+5. Download **BLOCK-CITY-PRO-3D-ANDROID-APK**, extract the ZIP, and install the APK on your Android phone.
 
-## Generar APK desde Android (sin PC)
-1. Abre la pestaña **Actions** de este repositorio.
-2. Selecciona **Build BLOCK CITY PRO APK** y pulsa **Run workflow** si aparece.
-3. Espera el check verde de finalización.
-4. Abre la ejecución, baja a **Artifacts** y descarga `BLOCK-CITY-PRO-APK`.
-5. Extrae el ZIP en el teléfono y toca `app-debug.apk` para instalar.
+## Project files
+- `godot/` — Godot project, procedural 3D city, player and camera scripts.
+- `godot/export_presets.cfg` — Android export preset.
+- `godot/icon.svg` — BLOCK CITY PRO app/game icon.
+- `.github/workflows/android-apk.yml` — cloud Android APK build pipeline.
 
-## Limitaciones
-Es una **demo/prototipo 2D en canvas**, no un juego 3D tipo GTA ni una producción terminada. La APK generada es de depuración (`debug`), adecuada para probar; no es una versión de publicación firmada.
+## Current prototype scope
+This is an early 3D exploration prototype with generated buildings, roads, parks, trees, a decorative vehicle, a simple player/camera and touch movement UI. It is not yet a complete GTA-like game: proper driving physics, detailed character/vehicle assets, story missions, save system and real online multiplayer still need development. Online play requires a separate server/backend and network synchronization.
 
-## Compilar
-En un entorno con Android/Gradle: `gradle assembleDebug`.
+The generated APK is a debug/test build, not a Play Store release-signed package.
