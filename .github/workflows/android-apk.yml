@@ -27,7 +27,8 @@ jobs:
           curl -L --fail -o godot.zip https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip
           curl -L --fail -o templates.tpz https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz
           unzip -o godot.zip
-          unzip -o templates.tpz -d "$HOME/.local/share/godot/export_templates/4.3.stable"
+          unzip -o templates.tpz -d templates_unpack
+          cp -a templates_unpack/templates/. "$HOME/.local/share/godot/export_templates/4.3.stable/"
           chmod +x Godot_v4.3-stable_linux.x86_64
       - name: Import and validate project
         run: ./Godot_v4.3-stable_linux.x86_64 --headless --editor --path godot --quit
