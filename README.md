@@ -1,9 +1,28 @@
+<div align="center">
+<img src="app/src/main/assets/logo.svg" width="220" alt="BLOCK CITY PRO logo">
+
 # BLOCK CITY PRO 🚗🌆
-Proyecto Android WebView con juego HTML integrado y compilación automática de APK en GitHub Actions.
+**Demo jugable para Android • Proyecto compilable desde GitHub Actions**
+</div>
+
+Este repositorio contiene una aplicación Android en modo horizontal que carga el juego HTML desde sus recursos locales (funciona sin depender de una web externa).
+
+## Contenido
+- Proyecto Android con WebView y configuración de pantalla horizontal.
+- Juego HTML de ciudad con HUD, movimiento, salto y modo coche.
+- Pantalla de carga animada en español.
+- Logo SVG propio integrado en la pantalla de inicio.
+- Workflow de GitHub Actions para generar una APK debug automáticamente.
+
+## Generar APK desde Android (sin PC)
+1. Abre la pestaña **Actions** de este repositorio.
+2. Selecciona **Build BLOCK CITY PRO APK** y pulsa **Run workflow** si aparece.
+3. Espera el check verde de finalización.
+4. Abre la ejecución, baja a **Artifacts** y descarga `BLOCK-CITY-PRO-APK`.
+5. Extrae el ZIP en el teléfono y toca `app-debug.apk` para instalar.
+
+## Limitaciones
+Es una **demo/prototipo 2D en canvas**, no un juego 3D tipo GTA ni una producción terminada. La APK generada es de depuración (`debug`), adecuada para probar; no es una versión de publicación firmada.
 
 ## Compilar
-1. Abre **Actions** y permite los workflows si GitHub te lo pide.
-2. Ejecuta **Build BLOCK CITY PRO APK** o haz push a main.
-3. Descarga el artifact `BLOCK-CITY-PRO-APK` desde la ejecución terminada.
-
-La APK se genera como app-debug.apk (compilación de prueba, no firmada para publicación). El juego está integrado offline; el proyecto demo es una base sencilla para seguir ampliando.
+En un entorno con Android/Gradle: `gradle assembleDebug`.
